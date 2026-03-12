@@ -1,0 +1,588 @@
+/*Чтобы убрать отступы на страницу*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none; /*Убираем все подчеркивания*/
+}
+
+img {
+    max-width: 100%; /*Максимальная ширина изображений*/
+}
+
+.wrapper {
+    background: rgb(0, 0, 0) ; /*Цвет задний фон*/
+    width: 100%;
+}
+
+body {
+    color: #fff; /*цвет логотипа*/
+}
+
+
+
+.container {
+    width: 1400px; /*Ширина контейнера*/
+    margin: 0 auto; /*Распологается по центру и уже имеет отступы*/
+}
+
+header {
+    padding: 50px 0; /*Отступы шапки*/
+}
+
+
+header .Logotip , footer .blocks .Logotip{
+    text-transform: uppercase; /*Чтобы текст был в верхнем решистре*/
+    font-size: 29px; /*размер*/ 
+    font-weight: 800; /*жирность*/
+}
+
+
+header nav {
+    float: right; /*Чтобы позиционировалось по правую сторону*/
+    width: 50%; /*Ширина блока*/
+}
+
+
+header nav ul {
+    list-style: none; /*Удаоим стандартное отображение стипка(точки)*/
+    display: flex;
+    justify-content: space-between; /*Все элементы будут на всю ширену*/
+}
+
+header nav ul li {
+    display: inline-block; /*Что все это строчный блок*/
+}
+
+header nav ul li a { /*Цвет ссылок*/
+    color: #ffffff; 
+}
+
+header nav ul li:not(.btn) a:hover { /*Эффект наведение*/
+    border-bottom:  5px solid #DC7000; /*Обводка пикселей снизу*/
+}
+
+header nav ul li.btn a, .email .block button, .feedback .container button {  /*Кнопка Registr_vxod*/
+    background: #ff8800; /*цвет*/
+    padding: 9px 17px; /*отступы*/
+    border-radius: 5px; /*Скругление углов*/
+    transition: al 500ms ease; /*Эффект при наведении*/
+}
+
+header nav ul li.btn a:hover, .email .block button:hover{ /*При наведении на кнопку Registr_vxod меняет цвет*/
+    background: #5f3300;
+}
+
+/*Games*/
+
+.trending {
+    padding-top: 50px;
+}
+
+.trending h3 {
+    font-weight: 600;
+    font-size: 31px;
+}
+
+
+
+
+
+.trending .games {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 50px 0;
+
+}
+
+.trending .games span {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.trending .games span img {
+    position: relative;
+    top: 5px;
+    margin-right: 7px;
+}
+
+
+.big-text {
+    padding: 80px 0;
+    font-size: 35px;
+    font-weight: 600;
+    text-align: center;
+    width: 800px;
+}
+
+/*нижняя часть*/
+
+.email {
+    padding-bottom: 120px;
+}
+
+.email h3 {
+    margin-top: 60px;
+    font-size: 30px;
+}
+
+.email .block {
+    background: #1C140f;
+    margin-top: 30px;
+    border-radius: 10px;
+    padding: 40px 3%;
+    width: 94%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.email .block h4{
+    font-size: 30px;
+    font-weight: 500px;
+
+}
+
+.email .block p {
+    width: 500px;
+}
+
+.email .block input {
+    background: #fff;
+    border: 0;
+    border-radius: 5px;
+    width: 380px;
+    padding: 20px 30px;
+    position: relative;
+    right: -95px;
+    z-index: 1;
+    padding-right: 120px;
+
+}
+
+.email .block button {
+    cursor: pointer;
+    border: 0;
+    padding: 13px 17px;
+    position: relative;
+    z-index: 2;
+    color:#fff;
+}
+
+/*Страница про My games*/
+
+.hero-games {
+    position: relative;
+}
+
+
+
+.hero-games {
+    width: 25%;
+    border-radius: 10px;
+    padding: 50px 35px;
+    background: #25211D;
+}
+.hero-games h3 {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.hero-games .badge {
+    border-radius: 7px;
+    padding: 10px 20px;
+}
+
+
+.hero-games .badge.red {
+    background: red;
+}
+
+.hero-games  .badge.green {
+    background: green;
+}
+
+.hero-games  .badge.brown {
+    background: brown;
+}
+
+.hero-games .info {
+    width: 500px;
+    padding: 80px 0;
+}
+
+.hero-games .info h1 {
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+
+
+
+.work {
+    padding: 80px 0;
+
+}
+
+.work h2 {
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+
+.work .blocks {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.work .blocks .block {
+    width: 25%;
+    border-radius: 10px;
+    padding: 50px 35px;
+    background: #25211D;
+}
+
+.work .blocks .block h3 {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.work .blocks .block .badge {
+    border-radius: 7px;
+    padding: 10px 20px;
+}
+
+
+.work .blocks .block .badge.red {
+    background: red;
+}
+
+.work .blocks .block .badge.green {
+    background: green;
+}
+
+.work .blocks .block .badge.brown {
+    background: brown;
+}
+
+/*Podderzka*/
+
+.feedback {
+    padding: 40px;
+    background: rgb(53, 53, 53);
+
+}
+
+.feedback h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.feedback p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+.feedback form {
+    margin: 80px auto;
+    width: 600px;
+}
+
+.feedback form .inline {
+    display: flex;
+    justify-content: space-between;
+}
+
+.feedback form .inline > div {
+    width: 50%;
+}
+
+.feedback form label {
+    color:#fffffe;
+    font-size: 15px;
+}
+
+.feedback form input,
+.feedback form textarea{
+    background: #494947;
+    border-radius: 15px;
+    border: 0.6px solid #ffffff;
+    display: block;
+    width: 90%;
+    padding: 20px 10px;
+    outline: none;
+    color: #fff;
+}
+
+
+.feedback .container button {  /*Кнопка Registr_vxod*/
+    background: #ff8800; /*цвет*/
+    padding: 10px 15px; /*отступы*/
+    margin-top: 10px;
+    float: left;
+    border-radius: 8px; /*Скругление углов*/
+    transition: al 500ms ease; /*Эффект при наведении*/
+}
+
+/*Coobzestva*/
+
+.Coobzestva h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.Coobzestva p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+.Coobzestva form {
+    margin: 128px auto;
+    width: 600px;
+}
+
+.Coobzestva form .CCC {
+    padding: 15px;
+    display: contents;
+    justify-content: space-between;
+}
+
+.Coobzestva form .CCC > div {
+    width: 50%;
+}
+
+.Coobzestva form label {
+    color:#fffffe;
+    font-size: 15px;
+}
+
+.Coobzestva form input,
+.Coobzestva form textarea{
+    background: #494947;
+    border-radius: 15px;
+    border: 0.6px solid #ffffff;
+    display: block;
+    width: 90%;
+    padding: 25px 10px;
+    outline: none;
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+/*Pokypki*/
+
+.hero-games .info {
+    width: 500px;
+    padding: 1px 0px;
+    float: left;
+
+}
+ 
+.hero-games .info h1 {
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+.works {
+    padding: 80px 0;
+}
+
+.works h3 {
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+
+.works .blocks{
+    display: flex;
+    justify-content: space-between;
+}
+
+.works .blocks .block {
+    width: 25%;
+    border-radius: 10px;
+    padding: 50px 35px;
+    background: #1C140f;
+}
+
+.works .blocks .block h3 {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.works .blocks .block .badge {
+    border-radius: 7px;
+    padding: 10px 20px;
+
+
+}
+
+.works .blocks .block .badge.red{
+    background: red;
+}
+
+.works .blocks .block .badge.Yellow{
+    background: Yellow;
+}
+.works .blocks .block .badge.gold{
+    background: gold;
+}
+
+.blockstwe {
+    padding: 80px 0;
+}
+
+.blockstwe h5 {
+    font-size: 25px;
+    margin-bottom: 45px;
+}
+
+.blockstwe .twe {
+    display: flex;
+    justify-content: space-between;
+}
+
+.blockstwe .twe .block2 {
+    width: 25%;
+    border-radius: 10px;
+    padding: 50px 35px;
+    background: #1C140f;
+}
+
+
+
+.blockstwe .twe .block2 h5 {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.blockstwe .twe .block2 .badge {
+    border-radius: 7px;
+    padding: 10px 20px;
+
+}
+
+.blockstwe .twe .block2 .badge.Orange{
+    background: Orange;
+}
+
+.blockstwe .twe .block2 .badge.Pink{
+    background: Pink;
+}
+.blockstwe .twe .block2 .badge.Purple{
+    background: Purple;
+}
+
+
+/*Footer*/
+
+footer {
+    background: #000;
+    padding: 50px;
+}
+
+footer .blocks {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .blocks p{
+    width: 300px;
+    margin: 15px 0;
+}
+
+footer .blocks h4 {
+    font-weight: 500;
+    font-size: 17px;
+} 
+
+footer .blocks ul {
+    list-style: none;
+}
+
+footer .blocks ul li {
+    margin-top:  7px;
+}
+
+footer hr {
+    margin: 30px 0;
+    border: 0;
+    height: 0.6px;
+    background: #ffffff;
+}
+
+footer > p {
+    text-align: center;
+}
+
+/*Regictr_vxod*/
+
+.feedback2 {
+    padding: 40px;
+    background: rgb(53, 53, 53);
+
+}
+
+.feedback2 h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.feedback2 p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+.feedback2 form {
+    margin: 80px auto;
+    width: 600px;
+}
+
+.feedback2 form .inline2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.feedback2 form .inline2 > div {
+    width: 50%;
+}
+
+.feedback2 form label {
+    color:#fffffe;
+    font-size: 15px;
+}
+
+.feedback2 form input,
+.feedback2 form textarea{
+    background: #494947;
+    border-radius: 15px;
+    border: 0.6px solid #ffffff;
+    display: block;
+    width: 90%;
+    padding: 20px 10px;
+    outline: none;
+    color: #fff;
+}
+
+
+.feedback2 .container button {  /*Кнопка Registr_vxod*/
+    background: #ff8800; /*цвет*/
+    padding: 10px 15px; /*отступы*/
+    margin-top: 10px;
+    float: left;
+    border-radius: 8px; /*Скругление углов*/
+    transition: al 500ms ease; /*Эффект при наведении*/
+}
